@@ -219,4 +219,4 @@ Web: 134 Vitest tests in 12 files: the same 23 vectors plus a check that the fil
 
 ---
 
-Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
+Built by sinnercode. Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
